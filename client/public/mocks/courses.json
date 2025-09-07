@@ -1,0 +1,232 @@
+[
+  {
+    "_id": "2",
+    "title": "Social Media Marketing",
+    "description": "Strategies for marketing on social platforms. Learn to create effective campaigns across major platforms.",
+    "domain": "Marketing Digital",
+    "startDate": "2025-03-01",
+    "endDate": "2025-04-30",
+    "sessions": 8,
+    "cost": 1800,
+    "priceUnit": "RON",
+    "image": "https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=600&h=400&auto=format&fit=crop",
+    "availableSlots": 8,
+    "language": "en",
+    "professorId": "p2",
+    "studentsEnrolled": []
+  },
+  {
+    "_id": "1",
+    "title": "Web Development Fundamentals",
+    "description": "Learn HTML, CSS & JS. Create modern, responsive websites with essential web development skills.",
+    "domain": "IT & Programming",
+    "startDate": "2025-02-15",
+    "endDate": "2025-04-15",
+    "sessions": 12,
+    "cost": 2500,
+    "priceUnit": "RON",
+    "image": "https://images.unsplash.com/photo-1547658719-da2b51169166?w=600&h=400&auto=format&fit=crop",
+    "availableSlots": 12,
+    "language": "ro",
+    "professorId": "p1",
+    "studentsEnrolled": [],
+    "modules": [
+      {
+        "title": "Introduction to Development",
+        "lessons": [
+          {
+            "title": "Lesson 1: Setting Up Your Development Environment",
+            "duration": "45 min"
+          },
+          {
+            "title": "Lesson 2: HTML Structure and Semantics",
+            "duration": "60 min"
+          },
+          {
+            "title": "Lesson 3: Basic CSS Styling",
+            "duration": "50 min"
+          }
+        ]
+      },
+      {
+        "title": "Building Foundations",
+        "lessons": [
+          {
+            "title": "Lesson 1: CSS Layout Techniques",
+            "duration": "55 min"
+          },
+          {
+            "title": "Lesson 2: JavaScript Fundamentals",
+            "duration": "65 min"
+          },
+          {
+            "title": "Lesson 3: DOM Manipulation",
+            "duration": "45 min"
+          }
+        ]
+      },
+      {
+        "title": "Advanced Techniques",
+        "lessons": [
+          {
+            "title": "Lesson 1: Responsive Design",
+            "duration": "60 min"
+          },
+          {
+            "title": "Lesson 2: Working with Forms",
+            "duration": "50 min"
+          },
+          {
+            "title": "Lesson 3: API Integration",
+            "duration": "70 min"
+          }
+        ]
+      },
+      {
+        "title": "Project Implementation",
+        "lessons": [
+          {
+            "title": "Lesson 1: Project Planning",
+            "duration": "40 min"
+          },
+          {
+            "title": "Lesson 2: Implementation Best Practices",
+            "duration": "55 min"
+          },
+          {
+            "title": "Lesson 3: Deployment and Testing",
+            "duration": "50 min"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "3",
+    "title": "Principios de Diseño UX/UI",
+    "description": "Fundamentos de diseño de interfaz moderna. Aprende a crear experiencias de usuario atractivas y funcionales.",
+    "domain": "Design",
+    "startDate": "2025-05-15",
+    "endDate": "2025-06-20",
+    "sessions": 10,
+    "cost": 2200,
+    "priceUnit": "RON",
+    "image": "https://images.unsplash.com/photo-1513710239666-c29e2c09dc32?w=600&h=400&auto=format&fit=crop",
+    "availableSlots": 20,
+    "language": "es",
+    "professorId": "p3",
+    "studentsEnrolled": []
+  },
+  {
+    "_id": "4",
+    "title": "Dezvoltare aplicații mobile",
+    "description": "Învață să dezvolți aplicații mobile native pentru Android și iOS folosind React Native.",
+    "domain": "IT & Programming",
+    "startDate": "2025-04-10",
+    "endDate": "2025-06-15",
+    "sessions": 14,
+    "cost": 2800,
+    "priceUnit": "RON",
+    "image": "https://images.unsplash.com/photo-1526498460520-4c246339dccb?w=600&h=400&auto=format&fit=crop",
+    "availableSlots": 15,
+    "language": "ro",
+    "professorId": "p4",
+    "studentsEnrolled": []
+  },
+  {
+    "_id": "5",
+    "title": "Data Science Fundamentals",
+    "description": "Learn the basics of data analysis, visualization, and machine learning with Python.",
+    "domain": "Data & Analytics",
+    "startDate": "2025-05-01",
+    "endDate": "2025-07-15",
+    "sessions": 16,
+    "cost": 3200,
+    "priceUnit": "RON",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&auto=format&fit=crop",
+    "availableSlots": 10,
+    "language": "en",
+    "professorId": "p5",
+    "studentsEnrolled": []
+  },
+  {
+    "_id": "6",
+    "title": "Grundlagen der Künstlichen Intelligenz",
+    "description": "Verstehen Sie die Grundlagen der KI, maschinelles Lernen und neuronale Netze.",
+    "domain": "AI & Machine Learning",
+    "startDate": "2025-06-10",
+    "endDate": "2025-08-20",
+    "sessions": 14,
+    "cost": 3400,
+    "priceUnit": "RON",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&auto=format&fit=crop",
+    "availableSlots": 12,
+    "language": "de",
+    "professorId": "p6",
+    "studentsEnrolled": []
+  },
+  {
+    "_id": "7",
+    "title": "Photographie avancée",
+    "description": "Maîtrisez les techniques avancées de photographie et d'édition d'images.",
+    "domain": "Photography",
+    "startDate": "2025-04-05",
+    "endDate": "2025-05-30",
+    "sessions": 10,
+    "cost": 1950,
+    "priceUnit": "RON",
+    "image": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=600&h=400&auto=format&fit=crop",
+    "availableSlots": 8,
+    "language": "fr",
+    "professorId": "p7",
+    "studentsEnrolled": []
+  },
+  {
+    "_id": "8",
+    "title": "Tehnici moderne de design grafic",
+    "description": "Explorează tehnici avansate de design folosind Adobe Creative Suite pentru proiecte profesionale.",
+    "domain": "Design",
+    "startDate": "2025-07-01",
+    "endDate": "2025-08-30",
+    "sessions": 12,
+    "cost": 2400,
+    "priceUnit": "RON",
+    "image": "https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600&h=400&auto=format&fit=crop",
+    "availableSlots": 15,
+    "language": "ro",
+    "professorId": "p8",
+    "studentsEnrolled": []
+  },
+  {
+    "_id": "9",
+    "title": "Business Intelligence & Analytics",
+    "description": "Learn to transform data into actionable insights for better business decisions.",
+    "domain": "Data & Analytics",
+    "startDate": "2025-08-15",
+    "endDate": "2025-10-30",
+    "sessions": 14,
+    "cost": 3100,
+    "priceUnit": "RON",
+    "image": "https://images.unsplash.com/photo-1560472355-536de3962603?w=600&h=400&auto=format&fit=crop",
+    "availableSlots": 10,
+    "language": "en",
+    "professorId": "p9",
+    "studentsEnrolled": []
+  },
+  {
+    "_id": "10",
+    "title": "Marketing Digital para Emprendedores",
+    "description": "Estrategias efectivas de marketing digital para pequeños negocios y startups.",
+    "domain": "Marketing Digital",
+    "startDate": "2025-05-20",
+    "endDate": "2025-07-10",
+    "sessions": 8,
+    "cost": 1750,
+    "priceUnit": "RON",
+    "image": "https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=600&h=400&auto=format&fit=crop",
+    "availableSlots": 20,
+    "language": "es",
+    "professorId": "p10",
+    "studentsEnrolled": []
+  }
+]

@@ -1,0 +1,2025 @@
+[{
+  "_id": {
+    "$oid": "6834dd616890bec89b82e32f"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d5"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0242"
+  },
+  "enrollmentDate": {
+    "$date": "2024-01-18T10:30:00.000Z"
+  },
+  "totalCost": 450,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-01-18T10:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-20T15:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6834de546890bec89b82e381"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d6"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0242"
+  },
+  "enrollmentDate": {
+    "$date": "2024-01-22T14:15:00.000Z"
+  },
+  "totalCost": 450,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-01-22T14:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-25T12:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6834e075a66eeb3028b332df"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d7"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0243"
+  },
+  "enrollmentDate": {
+    "$date": "2024-02-25T09:45:00.000Z"
+  },
+  "totalCost": 650,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-02-25T09:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-25T16:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6834e120a66eeb3028b33307"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d8"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0243"
+  },
+  "enrollmentDate": {
+    "$date": "2024-02-28T11:20:00.000Z"
+  },
+  "totalCost": 650,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 95,
+  "createdAt": {
+    "$date": "2024-02-28T11:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-20T14:10:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6834e2221d049fb98be8c3fc"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d9"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0244"
+  },
+  "enrollmentDate": {
+    "$date": "2024-03-15T13:30:00.000Z"
+  },
+  "totalCost": 850,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-03-15T13:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-15T17:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6834e23a1d049fb98be8c42b"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9da"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0244"
+  },
+  "enrollmentDate": {
+    "$date": "2024-03-20T16:45:00.000Z"
+  },
+  "totalCost": 850,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 88,
+  "createdAt": {
+    "$date": "2024-03-20T16:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-10T19:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6834e33352dcf424172d6910"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9db"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0245"
+  },
+  "enrollmentDate": {
+    "$date": "2024-04-20T12:15:00.000Z"
+  },
+  "totalCost": 750,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-04-20T12:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-20T15:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683625b584d65c99b2c57c27"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9dc"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0245"
+  },
+  "enrollmentDate": {
+    "$date": "2024-04-25T08:45:00.000Z"
+  },
+  "totalCost": 750,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 92,
+  "createdAt": {
+    "$date": "2024-04-25T08:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-15T11:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9f0"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9dd"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0246"
+  },
+  "enrollmentDate": {
+    "$date": "2024-05-25T14:30:00.000Z"
+  },
+  "totalCost": 550,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-05-25T14:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-25T16:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9f1"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9de"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0246"
+  },
+  "enrollmentDate": {
+    "$date": "2024-05-28T10:15:00.000Z"
+  },
+  "totalCost": 550,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 85,
+  "createdAt": {
+    "$date": "2024-05-28T10:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-20T13:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9f2"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9df"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0247"
+  },
+  "enrollmentDate": {
+    "$date": "2024-06-30T11:45:00.000Z"
+  },
+  "totalCost": 1200,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-06-30T11:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-30T18:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9f3"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e0"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0247"
+  },
+  "enrollmentDate": {
+    "$date": "2024-07-05T15:20:00.000Z"
+  },
+  "totalCost": 1200,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 78,
+  "createdAt": {
+    "$date": "2024-07-05T15:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-25T14:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9f4"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e1"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0248"
+  },
+  "enrollmentDate": {
+    "$date": "2024-08-05T09:30:00.000Z"
+  },
+  "totalCost": 950,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-08-05T09:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-11-05T16:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9f5"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e2"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0248"
+  },
+  "enrollmentDate": {
+    "$date": "2024-08-10T13:15:00.000Z"
+  },
+  "totalCost": 950,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 90,
+  "createdAt": {
+    "$date": "2024-08-10T13:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-11-01T12:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9f6"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e3"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0249"
+  },
+  "enrollmentDate": {
+    "$date": "2024-09-20T10:45:00.000Z"
+  },
+  "totalCost": 800,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-09-20T10:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-12-20T15:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9f7"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e4"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0249"
+  },
+  "enrollmentDate": {
+    "$date": "2024-09-25T14:20:00.000Z"
+  },
+  "totalCost": 800,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 85,
+  "createdAt": {
+    "$date": "2024-09-25T14:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-12-15T11:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9f8"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d5"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a024a"
+  },
+  "enrollmentDate": {
+    "$date": "2024-10-25T11:30:00.000Z"
+  },
+  "totalCost": 1100,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 65,
+  "createdAt": {
+    "$date": "2024-10-25T11:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-15T14:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9f9"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d6"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a024a"
+  },
+  "enrollmentDate": {
+    "$date": "2024-10-30T16:15:00.000Z"
+  },
+  "totalCost": 1100,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 58,
+  "createdAt": {
+    "$date": "2024-10-30T16:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-10T09:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9fa"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d7"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a024b"
+  },
+  "enrollmentDate": {
+    "$date": "2024-11-30T12:45:00.000Z"
+  },
+  "totalCost": 900,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 35,
+  "createdAt": {
+    "$date": "2024-11-30T12:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-20T15:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9fb"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d8"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a024b"
+  },
+  "enrollmentDate": {
+    "$date": "2024-12-05T08:30:00.000Z"
+  },
+  "totalCost": 900,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 28,
+  "createdAt": {
+    "$date": "2024-12-05T08:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-15T11:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9fc"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d9"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a024c"
+  },
+  "enrollmentDate": {
+    "$date": "2025-01-15T14:20:00.000Z"
+  },
+  "totalCost": 1350,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 15,
+  "createdAt": {
+    "$date": "2025-01-15T14:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-01T10:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9fd"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9da"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a024c"
+  },
+  "enrollmentDate": {
+    "$date": "2025-01-20T09:30:00.000Z"
+  },
+  "totalCost": 1350,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 12,
+  "createdAt": {
+    "$date": "2025-01-20T09:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-05T16:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9fe"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9db"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a024d"
+  },
+  "enrollmentDate": {
+    "$date": "2025-02-20T11:45:00.000Z"
+  },
+  "totalCost": 850,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 8,
+  "createdAt": {
+    "$date": "2025-02-20T11:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-01T14:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9ff"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9dc"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a024d"
+  },
+  "enrollmentDate": {
+    "$date": "2025-02-25T15:20:00.000Z"
+  },
+  "totalCost": 850,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 5,
+  "createdAt": {
+    "$date": "2025-02-25T15:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-05T12:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c900"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9dd"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a024e"
+  },
+  "enrollmentDate": {
+    "$date": "2025-03-25T10:30:00.000Z"
+  },
+  "totalCost": 650,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 0,
+  "createdAt": {
+    "$date": "2025-03-25T10:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-25T10:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c901"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9de"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a024e"
+  },
+  "enrollmentDate": {
+    "$date": "2025-03-28T13:45:00.000Z"
+  },
+  "totalCost": 650,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 0,
+  "createdAt": {
+    "$date": "2025-03-28T13:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-28T13:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c902"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9df"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a024f"
+  },
+  "enrollmentDate": {
+    "$date": "2025-04-30T16:20:00.000Z"
+  },
+  "totalCost": 950,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 0,
+  "createdAt": {
+    "$date": "2025-04-30T16:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-30T16:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c903"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e0"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a024f"
+  },
+  "enrollmentDate": {
+    "$date": "2025-05-05T12:15:00.000Z"
+  },
+  "totalCost": 950,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 0,
+  "createdAt": {
+    "$date": "2025-05-05T12:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-05T12:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c904"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e1"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0250"
+  },
+  "enrollmentDate": {
+    "$date": "2025-06-02T09:30:00.000Z"
+  },
+  "totalCost": 1150,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 0,
+  "createdAt": {
+    "$date": "2025-06-02T09:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-02T09:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c905"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e2"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0250"
+  },
+  "enrollmentDate": {
+    "$date": "2025-06-05T14:45:00.000Z"
+  },
+  "totalCost": 1150,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 0,
+  "createdAt": {
+    "$date": "2025-06-05T14:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-05T14:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6834bc53b1d81fff37585eeb"
+  },
+  "studentId": {
+    "$oid": "6834bc53b1d81fff37585eeb"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0243"
+  },
+  "enrollmentDate": {
+    "$date": "2024-03-01T10:30:00.000Z"
+  },
+  "totalCost": 650,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-03-01T10:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-25T15:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828cbfdd6919f0340629a1d"
+  },
+  "studentId": {
+    "$oid": "6828cbfdd6919f0340629a1d"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0242"
+  },
+  "enrollmentDate": {
+    "$date": "2024-01-25T14:20:00.000Z"
+  },
+  "totalCost": 450,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-01-25T14:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-18T16:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c906"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e3"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0244"
+  },
+  "enrollmentDate": {
+    "$date": "2024-03-25T11:15:00.000Z"
+  },
+  "totalCost": 850,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 95,
+  "createdAt": {
+    "$date": "2024-03-25T11:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-20T14:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c907"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e4"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0245"
+  },
+  "enrollmentDate": {
+    "$date": "2024-04-30T15:45:00.000Z"
+  },
+  "totalCost": 750,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 88,
+  "createdAt": {
+    "$date": "2024-04-30T15:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-25T12:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c908"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d5"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0246"
+  },
+  "enrollmentDate": {
+    "$date": "2024-06-01T09:30:00.000Z"
+  },
+  "totalCost": 550,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-06-01T09:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-30T17:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c909"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d6"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0247"
+  },
+  "enrollmentDate": {
+    "$date": "2024-07-10T13:20:00.000Z"
+  },
+  "totalCost": 1200,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 82,
+  "createdAt": {
+    "$date": "2024-07-10T13:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-20T16:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c90a"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d7"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0248"
+  },
+  "enrollmentDate": {
+    "$date": "2024-08-15T10:45:00.000Z"
+  },
+  "totalCost": 950,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-08-15T10:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-11-10T14:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c90b"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d8"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0249"
+  },
+  "enrollmentDate": {
+    "$date": "2024-09-30T12:15:00.000Z"
+  },
+  "totalCost": 800,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 92,
+  "createdAt": {
+    "$date": "2024-09-30T12:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-12-25T18:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c90c"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d9"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a024a"
+  },
+  "enrollmentDate": {
+    "$date": "2024-11-01T14:30:00.000Z"
+  },
+  "totalCost": 1100,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 45,
+  "createdAt": {
+    "$date": "2024-11-01T14:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-25T11:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c90d"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9da"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a024b"
+  },
+  "enrollmentDate": {
+    "$date": "2024-12-01T16:45:00.000Z"
+  },
+  "totalCost": 900,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 22,
+  "createdAt": {
+    "$date": "2024-12-01T16:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-30T13:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca00"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d5"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0251"
+  },
+  "enrollmentDate": {
+    "$date": "2024-01-10T09:00:00.000Z"
+  },
+  "totalCost": 550,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-01-10T09:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-10T17:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca01"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d6"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0251"
+  },
+  "enrollmentDate": {
+    "$date": "2024-01-15T14:30:00.000Z"
+  },
+  "totalCost": 550,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 95,
+  "createdAt": {
+    "$date": "2024-01-15T14:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-08T16:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca02"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d7"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0252"
+  },
+  "enrollmentDate": {
+    "$date": "2024-02-08T11:15:00.000Z"
+  },
+  "totalCost": 650,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-02-08T11:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-08T15:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca03"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d8"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0252"
+  },
+  "enrollmentDate": {
+    "$date": "2024-02-12T16:45:00.000Z"
+  },
+  "totalCost": 650,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 88,
+  "createdAt": {
+    "$date": "2024-02-12T16:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-05T14:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca04"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d9"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0253"
+  },
+  "enrollmentDate": {
+    "$date": "2024-03-05T10:30:00.000Z"
+  },
+  "totalCost": 700,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-03-05T10:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-05T18:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca05"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9da"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0253"
+  },
+  "enrollmentDate": {
+    "$date": "2024-03-08T13:20:00.000Z"
+  },
+  "totalCost": 700,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 92,
+  "createdAt": {
+    "$date": "2024-03-08T13:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-01T16:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca06"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9db"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0254"
+  },
+  "enrollmentDate": {
+    "$date": "2024-04-05T15:45:00.000Z"
+  },
+  "totalCost": 850,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-04-05T15:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-05T19:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca07"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9dc"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0254"
+  },
+  "enrollmentDate": {
+    "$date": "2024-04-10T12:30:00.000Z"
+  },
+  "totalCost": 850,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 85,
+  "createdAt": {
+    "$date": "2024-04-10T12:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-01T17:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca08"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9dd"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0255"
+  },
+  "enrollmentDate": {
+    "$date": "2024-05-05T09:15:00.000Z"
+  },
+  "totalCost": 950,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-05-05T09:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-05T16:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca09"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9de"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0255"
+  },
+  "enrollmentDate": {
+    "$date": "2024-05-08T14:20:00.000Z"
+  },
+  "totalCost": 950,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 78,
+  "createdAt": {
+    "$date": "2024-05-08T14:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-01T13:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca10"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9df"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0256"
+  },
+  "enrollmentDate": {
+    "$date": "2024-06-05T11:30:00.000Z"
+  },
+  "totalCost": 1100,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-06-05T11:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-05T18:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca11"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e0"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0256"
+  },
+  "enrollmentDate": {
+    "$date": "2024-06-10T16:15:00.000Z"
+  },
+  "totalCost": 1100,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 90,
+  "createdAt": {
+    "$date": "2024-06-10T16:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-01T15:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca12"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e1"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0257"
+  },
+  "enrollmentDate": {
+    "$date": "2024-07-05T10:45:00.000Z"
+  },
+  "totalCost": 1200,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-07-05T10:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-05T17:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca13"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e2"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0257"
+  },
+  "enrollmentDate": {
+    "$date": "2024-07-08T13:30:00.000Z"
+  },
+  "totalCost": 1200,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 88,
+  "createdAt": {
+    "$date": "2024-07-08T13:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-01T14:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca14"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e3"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0258"
+  },
+  "enrollmentDate": {
+    "$date": "2024-08-05T12:15:00.000Z"
+  },
+  "totalCost": 900,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-08-05T12:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-11-05T19:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca15"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e4"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0258"
+  },
+  "enrollmentDate": {
+    "$date": "2024-08-10T15:45:00.000Z"
+  },
+  "totalCost": 900,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 82,
+  "createdAt": {
+    "$date": "2024-08-10T15:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-11-01T16:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca16"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d5"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0259"
+  },
+  "enrollmentDate": {
+    "$date": "2024-09-05T09:30:00.000Z"
+  },
+  "totalCost": 500,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-09-05T09:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-11-05T14:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca17"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d6"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0259"
+  },
+  "enrollmentDate": {
+    "$date": "2024-09-08T14:20:00.000Z"
+  },
+  "totalCost": 500,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 95,
+  "createdAt": {
+    "$date": "2024-09-08T14:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-11-01T17:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca18"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d7"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a025a"
+  },
+  "enrollmentDate": {
+    "$date": "2024-10-05T11:45:00.000Z"
+  },
+  "totalCost": 1300,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 45,
+  "createdAt": {
+    "$date": "2024-10-05T11:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-30T16:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca19"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d8"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a025a"
+  },
+  "enrollmentDate": {
+    "$date": "2024-10-10T16:30:00.000Z"
+  },
+  "totalCost": 1300,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 38,
+  "createdAt": {
+    "$date": "2024-10-10T16:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-15T12:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca20"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d9"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a025b"
+  },
+  "enrollmentDate": {
+    "$date": "2024-11-05T10:15:00.000Z"
+  },
+  "totalCost": 1000,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 25,
+  "createdAt": {
+    "$date": "2024-11-05T10:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-25T14:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca21"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9da"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a025b"
+  },
+  "enrollmentDate": {
+    "$date": "2024-11-08T13:45:00.000Z"
+  },
+  "totalCost": 1000,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 20,
+  "createdAt": {
+    "$date": "2024-11-08T13:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-20T16:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca22"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9db"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a025c"
+  },
+  "enrollmentDate": {
+    "$date": "2024-12-05T12:30:00.000Z"
+  },
+  "totalCost": 750,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 15,
+  "createdAt": {
+    "$date": "2024-12-05T12:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-30T11:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca23"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9dc"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a025c"
+  },
+  "enrollmentDate": {
+    "$date": "2024-12-08T15:15:00.000Z"
+  },
+  "totalCost": 750,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 12,
+  "createdAt": {
+    "$date": "2024-12-08T15:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-25T13:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca24"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9dd"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a025d"
+  },
+  "enrollmentDate": {
+    "$date": "2025-01-18T09:45:00.000Z"
+  },
+  "totalCost": 1400,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 8,
+  "createdAt": {
+    "$date": "2025-01-18T09:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-01T14:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca25"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9de"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a025d"
+  },
+  "enrollmentDate": {
+    "$date": "2025-01-20T14:20:00.000Z"
+  },
+  "totalCost": 1400,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 5,
+  "createdAt": {
+    "$date": "2025-01-20T14:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-05T16:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca26"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9df"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a025e"
+  },
+  "enrollmentDate": {
+    "$date": "2025-02-05T11:30:00.000Z"
+  },
+  "totalCost": 950,
+  "priceUnit": "RON",
+  "status": "future",
+  "progress": 0,
+  "createdAt": {
+    "$date": "2025-02-05T11:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-05T11:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca27"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e0"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a025e"
+  },
+  "enrollmentDate": {
+    "$date": "2025-02-08T16:45:00.000Z"
+  },
+  "totalCost": 950,
+  "priceUnit": "RON",
+  "status": "future",
+  "progress": 0,
+  "createdAt": {
+    "$date": "2025-02-08T16:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-08T16:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca28"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e1"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a025f"
+  },
+  "enrollmentDate": {
+    "$date": "2025-03-05T10:15:00.000Z"
+  },
+  "totalCost": 1250,
+  "priceUnit": "RON",
+  "status": "future",
+  "progress": 0,
+  "createdAt": {
+    "$date": "2025-03-05T10:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-05T10:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca29"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e2"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a025f"
+  },
+  "enrollmentDate": {
+    "$date": "2025-03-08T13:30:00.000Z"
+  },
+  "totalCost": 1250,
+  "priceUnit": "RON",
+  "status": "future",
+  "progress": 0,
+  "createdAt": {
+    "$date": "2025-03-08T13:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-08T13:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca30"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e3"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0260"
+  },
+  "enrollmentDate": {
+    "$date": "2025-04-05T12:45:00.000Z"
+  },
+  "totalCost": 1150,
+  "priceUnit": "RON",
+  "status": "future",
+  "progress": 0,
+  "createdAt": {
+    "$date": "2025-04-05T12:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-05T12:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca31"
+  },
+  "studentId": {
+    "$oid": "6828cbfdd6919f0340629a1d"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0251"
+  },
+  "enrollmentDate": {
+    "$date": "2024-01-20T08:30:00.000Z"
+  },
+  "totalCost": 550,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-01-20T08:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-20T15:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca32"
+  },
+  "studentId": {
+    "$oid": "6834bc53b1d81fff37585eeb"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0252"
+  },
+  "enrollmentDate": {
+    "$date": "2024-02-15T10:45:00.000Z"
+  },
+  "totalCost": 650,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 90,
+  "createdAt": {
+    "$date": "2024-02-15T10:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-15T14:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca33"
+  },
+  "studentId": {
+    "$oid": "6834b4f1b1d81fff37585e50"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0253"
+  },
+  "enrollmentDate": {
+    "$date": "2024-03-12T14:15:00.000Z"
+  },
+  "totalCost": 700,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 85,
+  "createdAt": {
+    "$date": "2024-03-12T14:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-12T17:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca34"
+  },
+  "studentId": {
+    "$oid": "6836ececdaa55d3715d6e9e4"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0254"
+  },
+  "enrollmentDate": {
+    "$date": "2024-04-15T11:30:00.000Z"
+  },
+  "totalCost": 850,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 95,
+  "createdAt": {
+    "$date": "2024-04-15T11:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-15T16:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca35"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d5"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0255"
+  },
+  "enrollmentDate": {
+    "$date": "2024-05-12T09:45:00.000Z"
+  },
+  "totalCost": 950,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 88,
+  "createdAt": {
+    "$date": "2024-05-12T09:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T14:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca36"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d6"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0256"
+  },
+  "enrollmentDate": {
+    "$date": "2024-06-15T13:20:00.000Z"
+  },
+  "totalCost": 1100,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 92,
+  "createdAt": {
+    "$date": "2024-06-15T13:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-15T18:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca37"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d7"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0257"
+  },
+  "enrollmentDate": {
+    "$date": "2024-07-12T15:45:00.000Z"
+  },
+  "totalCost": 1200,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-07-12T15:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-12T19:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca38"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d8"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0258"
+  },
+  "enrollmentDate": {
+    "$date": "2024-08-15T12:30:00.000Z"
+  },
+  "totalCost": 900,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 95,
+  "createdAt": {
+    "$date": "2024-08-15T12:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-11-15T17:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca39"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d9"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a0259"
+  },
+  "enrollmentDate": {
+    "$date": "2024-09-12T10:15:00.000Z"
+  },
+  "totalCost": 500,
+  "priceUnit": "RON",
+  "status": "completed",
+  "progress": 100,
+  "createdAt": {
+    "$date": "2024-09-12T10:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-11-12T15:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8ca40"
+  },
+  "studentId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9da"
+  },
+  "courseId": {
+    "$oid": "6828f312f00f81d6278a025a"
+  },
+  "enrollmentDate": {
+    "$date": "2024-10-15T14:45:00.000Z"
+  },
+  "totalCost": 1300,
+  "priceUnit": "RON",
+  "status": "active",
+  "progress": 35,
+  "createdAt": {
+    "$date": "2024-10-15T14:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-30T16:20:00.000Z"
+  },
+  "__v": 0
+}]

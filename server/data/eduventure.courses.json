@@ -1,0 +1,2177 @@
+[{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0242"
+  },
+  "title": "Introducere în Dezvoltarea Web",
+  "description": "Cursul perfect pentru începători care vor să învețe bazele dezvoltării web moderne. Acoperă HTML5, CSS3, JavaScript și principiile fundamentale ale web design-ului responsive.",
+  "domain": "Web Development",
+  "startDate": {
+    "$date": "2024-01-15T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-03-15T00:00:00.000Z"
+  },
+  "sessions": 16,
+  "cost": 450,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/web-development-intro.jpg",
+  "availableSlots": 25,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6828e7641730e8c5358df34a"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d5"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d6"
+    },
+    {
+      "$oid": "6828cbfdd6919f0340629a1d"
+    }
+  ],
+  "modules": [
+    {
+      "title": "HTML & CSS Fundamentals",
+      "lessons": [
+        {
+          "title": "Structura documentelor HTML",
+          "duration": "2h"
+        },
+        {
+          "title": "Stilizare cu CSS",
+          "duration": "2h"
+        },
+        {
+          "title": "Flexbox și Grid Layout",
+          "duration": "2h"
+        }
+      ]
+    },
+    {
+      "title": "JavaScript Basics",
+      "lessons": [
+        {
+          "title": "Variabile și funcții",
+          "duration": "2h"
+        },
+        {
+          "title": "DOM Manipulation",
+          "duration": "2h"
+        },
+        {
+          "title": "Event Handling",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-01-10T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-01-10T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0243"
+  },
+  "title": "React.js Masterclass",
+  "description": "Învață să construiești aplicații web moderne cu React.js. Acoperă hooks, state management, routing și integrarea cu API-uri REST.",
+  "domain": "Web Development",
+  "startDate": {
+    "$date": "2024-02-20T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-04-20T00:00:00.000Z"
+  },
+  "sessions": 18,
+  "cost": 650,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/react-masterclass.jpg",
+  "availableSlots": 20,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6828e7641730e8c5358df34a"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d7"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d8"
+    },
+    {
+      "$oid": "6834bc53b1d81fff37585eeb"
+    }
+  ],
+  "modules": [
+    {
+      "title": "React Fundamentals",
+      "lessons": [
+        {
+          "title": "Components și JSX",
+          "duration": "2h"
+        },
+        {
+          "title": "Props și State",
+          "duration": "2h"
+        },
+        {
+          "title": "React Hooks",
+          "duration": "3h"
+        }
+      ]
+    },
+    {
+      "title": "Advanced React",
+      "lessons": [
+        {
+          "title": "Context API",
+          "duration": "2h"
+        },
+        {
+          "title": "React Router",
+          "duration": "2h"
+        },
+        {
+          "title": "Performance Optimization",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-02-15T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-02-15T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0244"
+  },
+  "title": "Data Science cu Python",
+  "description": "Explorează lumea Data Science folosind Python. Învață pandas, numpy, matplotlib și construiește modele de machine learning.",
+  "domain": "Data Science",
+  "startDate": {
+    "$date": "2024-03-10T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-06-10T00:00:00.000Z"
+  },
+  "sessions": 24,
+  "cost": 850,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/data-science-python.jpg",
+  "availableSlots": 15,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d0"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d9"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9da"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9e3"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Python pentru Data Science",
+      "lessons": [
+        {
+          "title": "Pandas și NumPy",
+          "duration": "3h"
+        },
+        {
+          "title": "Data Visualization",
+          "duration": "2h"
+        },
+        {
+          "title": "Data Cleaning",
+          "duration": "2h"
+        }
+      ]
+    },
+    {
+      "title": "Machine Learning",
+      "lessons": [
+        {
+          "title": "Supervised Learning",
+          "duration": "3h"
+        },
+        {
+          "title": "Unsupervised Learning",
+          "duration": "3h"
+        },
+        {
+          "title": "Model Evaluation",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-03-05T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-05T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0245"
+  },
+  "title": "Mobile App Development with Flutter",
+  "description": "Build cross-platform mobile applications using Flutter and Dart. Learn to create beautiful, native-performance apps for iOS and Android.",
+  "domain": "Mobile Development",
+  "startDate": {
+    "$date": "2024-04-15T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-07-15T00:00:00.000Z"
+  },
+  "sessions": 20,
+  "cost": 750,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/flutter-development.jpg",
+  "availableSlots": 18,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d2"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9db"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9dc"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9e4"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Flutter Basics",
+      "lessons": [
+        {
+          "title": "Dart Programming Language",
+          "duration": "3h"
+        },
+        {
+          "title": "Widgets and Layouts",
+          "duration": "2h"
+        },
+        {
+          "title": "State Management",
+          "duration": "2h"
+        }
+      ]
+    },
+    {
+      "title": "Advanced Flutter",
+      "lessons": [
+        {
+          "title": "Navigation and Routing",
+          "duration": "2h"
+        },
+        {
+          "title": "API Integration",
+          "duration": "3h"
+        },
+        {
+          "title": "Publishing Apps",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-04-10T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-10T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0246"
+  },
+  "title": "UI/UX Design Fundamentals",
+  "description": "Învață principiile design-ului de interfețe și experiențe utilizator. Folosește Figma pentru a crea prototipuri interactive și wireframe-uri.",
+  "domain": "Design",
+  "startDate": {
+    "$date": "2024-05-20T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-07-20T00:00:00.000Z"
+  },
+  "sessions": 16,
+  "cost": 550,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/ui-ux-design.jpg",
+  "availableSlots": 22,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d3"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9dd"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9de"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d5"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Design Principles",
+      "lessons": [
+        {
+          "title": "Color Theory și Typography",
+          "duration": "2h"
+        },
+        {
+          "title": "Layout și Composition",
+          "duration": "2h"
+        },
+        {
+          "title": "User Research",
+          "duration": "2h"
+        }
+      ]
+    },
+    {
+      "title": "Prototyping",
+      "lessons": [
+        {
+          "title": "Wireframing în Figma",
+          "duration": "2h"
+        },
+        {
+          "title": "Interactive Prototypes",
+          "duration": "3h"
+        },
+        {
+          "title": "Usability Testing",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-05-15T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-15T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0247"
+  },
+  "title": "Artificial Intelligence & Machine Learning",
+  "description": "Deep dive into AI and ML concepts. Learn neural networks, deep learning, and implement AI solutions using TensorFlow and PyTorch.",
+  "domain": "Artificial Intelligence",
+  "startDate": {
+    "$date": "2024-06-25T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-10-25T00:00:00.000Z"
+  },
+  "sessions": 28,
+  "cost": 1200,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/ai-machine-learning.jpg",
+  "availableSlots": 12,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d4"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9df"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9e0"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d6"
+    }
+  ],
+  "modules": [
+    {
+      "title": "AI Fundamentals",
+      "lessons": [
+        {
+          "title": "Introduction to AI",
+          "duration": "2h"
+        },
+        {
+          "title": "Machine Learning Algorithms",
+          "duration": "3h"
+        },
+        {
+          "title": "Neural Networks",
+          "duration": "3h"
+        }
+      ]
+    },
+    {
+      "title": "Deep Learning",
+      "lessons": [
+        {
+          "title": "TensorFlow & Keras",
+          "duration": "4h"
+        },
+        {
+          "title": "Computer Vision",
+          "duration": "3h"
+        },
+        {
+          "title": "Natural Language Processing",
+          "duration": "3h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-06-20T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-20T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0248"
+  },
+  "title": "Cybersecurity Essentials",
+  "description": "Learn the fundamentals of cybersecurity, ethical hacking, and network security. Understand common vulnerabilities and how to protect against them.",
+  "domain": "Cybersecurity",
+  "startDate": {
+    "$date": "2024-08-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-11-01T00:00:00.000Z"
+  },
+  "sessions": 22,
+  "cost": 950,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/cybersecurity.jpg",
+  "availableSlots": 16,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d1"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9e1"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9e2"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d7"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Security Fundamentals",
+      "lessons": [
+        {
+          "title": "Network Security",
+          "duration": "3h"
+        },
+        {
+          "title": "Cryptography Basics",
+          "duration": "2h"
+        },
+        {
+          "title": "Risk Assessment",
+          "duration": "2h"
+        }
+      ]
+    },
+    {
+      "title": "Ethical Hacking",
+      "lessons": [
+        {
+          "title": "Penetration Testing",
+          "duration": "3h"
+        },
+        {
+          "title": "Vulnerability Assessment",
+          "duration": "3h"
+        },
+        {
+          "title": "Incident Response",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-07-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0249"
+  },
+  "title": "Cloud Computing cu AWS",
+  "description": "Explorează serviciile cloud Amazon Web Services. Învață să deploiezi aplicații scalabile și să gestionezi infrastructura cloud.",
+  "domain": "Cloud Computing",
+  "startDate": {
+    "$date": "2024-09-15T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-12-15T00:00:00.000Z"
+  },
+  "sessions": 20,
+  "cost": 800,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/aws-cloud.jpg",
+  "availableSlots": 14,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d1"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9e3"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9e4"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d8"
+    }
+  ],
+  "modules": [
+    {
+      "title": "AWS Basics",
+      "lessons": [
+        {
+          "title": "EC2 și S3",
+          "duration": "3h"
+        },
+        {
+          "title": "VPC și Networking",
+          "duration": "2h"
+        },
+        {
+          "title": "IAM și Security",
+          "duration": "2h"
+        }
+      ]
+    },
+    {
+      "title": "Advanced AWS",
+      "lessons": [
+        {
+          "title": "Lambda și Serverless",
+          "duration": "3h"
+        },
+        {
+          "title": "RDS și DynamoDB",
+          "duration": "2h"
+        },
+        {
+          "title": "CloudFormation",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-09-10T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-10T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a024a"
+  },
+  "title": "Blockchain Development",
+  "description": "Learn blockchain technology and smart contract development. Build decentralized applications using Ethereum and Solidity.",
+  "domain": "Blockchain",
+  "startDate": {
+    "$date": "2024-10-20T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-02-20T00:00:00.000Z"
+  },
+  "sessions": 26,
+  "cost": 1100,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/blockchain-dev.jpg",
+  "availableSlots": 10,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d4"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d5"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d6"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d9"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Blockchain Fundamentals",
+      "lessons": [
+        {
+          "title": "Blockchain Architecture",
+          "duration": "3h"
+        },
+        {
+          "title": "Cryptocurrency Basics",
+          "duration": "2h"
+        },
+        {
+          "title": "Consensus Mechanisms",
+          "duration": "2h"
+        }
+      ]
+    },
+    {
+      "title": "Smart Contracts",
+      "lessons": [
+        {
+          "title": "Solidity Programming",
+          "duration": "4h"
+        },
+        {
+          "title": "DApp Development",
+          "duration": "3h"
+        },
+        {
+          "title": "Web3 Integration",
+          "duration": "3h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-10-15T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-15T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a024b"
+  },
+  "title": "DevOps și CI/CD",
+  "description": "Învață să automatizezi procesele de dezvoltare și deployment. Folosește Docker, Kubernetes, Jenkins și alte tool-uri DevOps.",
+  "domain": "DevOps",
+  "startDate": {
+    "$date": "2024-11-25T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-03-25T00:00:00.000Z"
+  },
+  "sessions": 24,
+  "cost": 900,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/devops-cicd.jpg",
+  "availableSlots": 18,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d1"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d7"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d8"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9da"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Containerization",
+      "lessons": [
+        {
+          "title": "Docker Fundamentals",
+          "duration": "3h"
+        },
+        {
+          "title": "Docker Compose",
+          "duration": "2h"
+        },
+        {
+          "title": "Kubernetes Basics",
+          "duration": "3h"
+        }
+      ]
+    },
+    {
+      "title": "CI/CD Pipelines",
+      "lessons": [
+        {
+          "title": "Jenkins Setup",
+          "duration": "2h"
+        },
+        {
+          "title": "GitLab CI/CD",
+          "duration": "2h"
+        },
+        {
+          "title": "Monitoring și Logging",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-11-20T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-11-20T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a024c"
+  },
+  "title": "Full-Stack JavaScript Development",
+  "description": "Become a full-stack developer using the MERN stack. Build complete web applications from frontend to backend with MongoDB, Express, React, and Node.js.",
+  "domain": "Web Development",
+  "startDate": {
+    "$date": "2025-01-10T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-05-10T00:00:00.000Z"
+  },
+  "sessions": 30,
+  "cost": 1350,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/fullstack-mern.jpg",
+  "availableSlots": 20,
+  "language": "en",
+  "professorId": {
+    "$oid": "6828e7641730e8c5358df34a"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9d9"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9da"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Frontend Development",
+      "lessons": [
+        {
+          "title": "Advanced React Patterns",
+          "duration": "4h"
+        },
+        {
+          "title": "State Management with Redux",
+          "duration": "3h"
+        },
+        {
+          "title": "React Testing",
+          "duration": "2h"
+        }
+      ]
+    },
+    {
+      "title": "Backend Development",
+      "lessons": [
+        {
+          "title": "Node.js & Express APIs",
+          "duration": "4h"
+        },
+        {
+          "title": "MongoDB & Mongoose",
+          "duration": "3h"
+        },
+        {
+          "title": "Authentication & Security",
+          "duration": "3h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-01-05T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-05T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a024d"
+  },
+  "title": "iOS Development cu Swift",
+  "description": "Dezvoltă aplicații native pentru iOS folosind Swift și Xcode. Învață UIKit, SwiftUI și integrarea cu servicii Apple.",
+  "domain": "Mobile Development",
+  "startDate": {
+    "$date": "2025-02-15T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-06-15T00:00:00.000Z"
+  },
+  "sessions": 22,
+  "cost": 850,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/ios-swift.jpg",
+  "availableSlots": 15,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d2"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9db"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9dc"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Swift Programming",
+      "lessons": [
+        {
+          "title": "Swift Syntax și OOP",
+          "duration": "3h"
+        },
+        {
+          "title": "Optionals și Error Handling",
+          "duration": "2h"
+        },
+        {
+          "title": "Protocols și Extensions",
+          "duration": "2h"
+        }
+      ]
+    },
+    {
+      "title": "iOS Development",
+      "lessons": [
+        {
+          "title": "UIKit și Storyboards",
+          "duration": "3h"
+        },
+        {
+          "title": "SwiftUI Basics",
+          "duration": "3h"
+        },
+        {
+          "title": "Core Data și Networking",
+          "duration": "3h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-02-10T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-10T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a024e"
+  },
+  "title": "Digital Marketing & Analytics",
+  "description": "Master digital marketing strategies, SEO, social media marketing, and web analytics. Learn to create effective online campaigns.",
+  "domain": "Marketing",
+  "startDate": {
+    "$date": "2025-03-20T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-06-20T00:00:00.000Z"
+  },
+  "sessions": 18,
+  "cost": 650,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/digital-marketing.jpg",
+  "availableSlots": 25,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d3"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9dd"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9de"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Marketing Fundamentals",
+      "lessons": [
+        {
+          "title": "SEO & Content Marketing",
+          "duration": "3h"
+        },
+        {
+          "title": "Social Media Strategy",
+          "duration": "2h"
+        },
+        {
+          "title": "Email Marketing",
+          "duration": "2h"
+        }
+      ]
+    },
+    {
+      "title": "Analytics & Optimization",
+      "lessons": [
+        {
+          "title": "Google Analytics",
+          "duration": "2h"
+        },
+        {
+          "title": "A/B Testing",
+          "duration": "2h"
+        },
+        {
+          "title": "Conversion Optimization",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-03-15T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-15T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a024f"
+  },
+  "title": "Game Development cu Unity",
+  "description": "Creează jocuri 2D și 3D folosind Unity și C#. Învață game design, physics, animații și publicarea pe multiple platforme.",
+  "domain": "Game Development",
+  "startDate": {
+    "$date": "2025-04-25T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-08-25T00:00:00.000Z"
+  },
+  "sessions": 26,
+  "cost": 950,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/unity-gamedev.jpg",
+  "availableSlots": 12,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d4"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9df"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9e0"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Unity Basics",
+      "lessons": [
+        {
+          "title": "Unity Interface și Scenes",
+          "duration": "2h"
+        },
+        {
+          "title": "GameObjects și Components",
+          "duration": "3h"
+        },
+        {
+          "title": "C# Scripting pentru Unity",
+          "duration": "3h"
+        }
+      ]
+    },
+    {
+      "title": "Game Development",
+      "lessons": [
+        {
+          "title": "2D Game Development",
+          "duration": "4h"
+        },
+        {
+          "title": "3D Game Development",
+          "duration": "4h"
+        },
+        {
+          "title": "Publishing și Monetization",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-20T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-20T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0250"
+  },
+  "title": "Advanced Data Analytics",
+  "description": "Deep dive into advanced analytics techniques, big data processing, and business intelligence. Use tools like Tableau, Power BI, and Apache Spark.",
+  "domain": "Data Science",
+  "startDate": {
+    "$date": "2025-05-30T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-09-30T00:00:00.000Z"
+  },
+  "sessions": 28,
+  "cost": 1150,
+  "priceUnit": "RON",
+  "image": "https://i.ibb.co/gbqydgZm/advanced-analytics.jpg",
+  "availableSlots": 14,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d0"
+  },
+  "studentsEnrolled": [
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9e1"
+    },
+    {
+      "$oid": "6840a1b2c3d4e5f6a7b8c9e2"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Big Data Processing",
+      "lessons": [
+        {
+          "title": "Apache Spark Fundamentals",
+          "duration": "4h"
+        },
+        {
+          "title": "Data Warehousing",
+          "duration": "3h"
+        },
+        {
+          "title": "ETL Processes",
+          "duration": "3h"
+        }
+      ]
+    },
+    {
+      "title": "Business Intelligence",
+      "lessons": [
+        {
+          "title": "Tableau Advanced",
+          "duration": "3h"
+        },
+        {
+          "title": "Power BI Development",
+          "duration": "3h"
+        },
+        {
+          "title": "Statistical Analysis",
+          "duration": "3h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0251"
+  },
+  "title": "Python Programming Fundamentals",
+  "description": "Learn Python from scratch with hands-on projects. Perfect for beginners who want to master one of the most popular programming languages.",
+  "domain": "Programming",
+  "startDate": {
+    "$date": "2024-01-08T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-03-08T00:00:00.000Z"
+  },
+  "sessions": 20,
+  "cost": 550,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=800&h=600&fit=crop",
+  "availableSlots": 30,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d0"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Python Basics",
+      "lessons": [
+        {
+          "title": "Variables and Data Types",
+          "duration": "2h"
+        },
+        {
+          "title": "Control Structures",
+          "duration": "2h"
+        },
+        {
+          "title": "Functions and Modules",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-01-03T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-01-03T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0252"
+  },
+  "title": "Photography & Photo Editing",
+  "description": "Master digital photography techniques and photo editing with Adobe Photoshop and Lightroom. From composition to post-processing.",
+  "domain": "Creative Arts",
+  "startDate": {
+    "$date": "2024-02-05T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-04-05T00:00:00.000Z"
+  },
+  "sessions": 16,
+  "cost": 650,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=800&h=600&fit=crop",
+  "availableSlots": 20,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d3"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Photography Fundamentals",
+      "lessons": [
+        {
+          "title": "Camera Settings & Composition",
+          "duration": "3h"
+        },
+        {
+          "title": "Lighting Techniques",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-01-30T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-01-30T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0253"
+  },
+  "title": "Database Design & SQL",
+  "description": "Learn database design principles, SQL queries, and database administration. Work with MySQL, PostgreSQL, and MongoDB.",
+  "domain": "Database",
+  "startDate": {
+    "$date": "2024-03-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-05-01T00:00:00.000Z"
+  },
+  "sessions": 18,
+  "cost": 700,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=600&fit=crop",
+  "availableSlots": 25,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d1"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "SQL Fundamentals",
+      "lessons": [
+        {
+          "title": "Basic Queries",
+          "duration": "2h"
+        },
+        {
+          "title": "Joins and Subqueries",
+          "duration": "3h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-02-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-02-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0254"
+  },
+  "title": "Video Production & Editing",
+  "description": "Create professional videos from concept to final cut. Learn filming techniques, storytelling, and editing with Adobe Premiere Pro.",
+  "domain": "Creative Arts",
+  "startDate": {
+    "$date": "2024-04-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-06-01T00:00:00.000Z"
+  },
+  "sessions": 20,
+  "cost": 850,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=800&h=600&fit=crop",
+  "availableSlots": 15,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d3"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Video Production",
+      "lessons": [
+        {
+          "title": "Camera Work & Lighting",
+          "duration": "3h"
+        },
+        {
+          "title": "Audio Recording",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-03-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0255"
+  },
+  "title": "Network Administration & Security",
+  "description": "Master network configuration, administration, and security protocols. Learn Cisco networking, firewalls, and network troubleshooting.",
+  "domain": "Networking",
+  "startDate": {
+    "$date": "2024-05-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-08-01T00:00:00.000Z"
+  },
+  "sessions": 24,
+  "cost": 950,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=600&fit=crop",
+  "availableSlots": 18,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d1"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Network Fundamentals",
+      "lessons": [
+        {
+          "title": "OSI Model & TCP/IP",
+          "duration": "3h"
+        },
+        {
+          "title": "Routing & Switching",
+          "duration": "4h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-04-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0256"
+  },
+  "title": "3D Modeling & Animation",
+  "description": "Create stunning 3D models and animations using Blender. Learn modeling, texturing, rigging, and animation for games and films.",
+  "domain": "3D Graphics",
+  "startDate": {
+    "$date": "2024-06-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-09-01T00:00:00.000Z"
+  },
+  "sessions": 26,
+  "cost": 1100,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&h=600&fit=crop",
+  "availableSlots": 12,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d4"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "3D Modeling",
+      "lessons": [
+        {
+          "title": "Blender Interface",
+          "duration": "2h"
+        },
+        {
+          "title": "Modeling Techniques",
+          "duration": "4h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-05-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0257"
+  },
+  "title": "E-commerce Development",
+  "description": "Build complete e-commerce solutions using modern frameworks. Learn payment integration, inventory management, and user experience optimization.",
+  "domain": "E-commerce",
+  "startDate": {
+    "$date": "2024-07-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-10-01T00:00:00.000Z"
+  },
+  "sessions": 22,
+  "cost": 1200,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop",
+  "availableSlots": 16,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6828e7641730e8c5358df34a"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "E-commerce Fundamentals",
+      "lessons": [
+        {
+          "title": "Shopping Cart Development",
+          "duration": "3h"
+        },
+        {
+          "title": "Payment Gateway Integration",
+          "duration": "3h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-06-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0258"
+  },
+  "title": "Robotics & Arduino Programming",
+  "description": "Enter the world of robotics with Arduino and Raspberry Pi. Build autonomous robots, IoT devices, and learn embedded programming.",
+  "domain": "Robotics",
+  "startDate": {
+    "$date": "2024-08-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-11-01T00:00:00.000Z"
+  },
+  "sessions": 24,
+  "cost": 900,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=600&fit=crop",
+  "availableSlots": 14,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d4"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Arduino Basics",
+      "lessons": [
+        {
+          "title": "Microcontroller Programming",
+          "duration": "3h"
+        },
+        {
+          "title": "Sensors & Actuators",
+          "duration": "3h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-07-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0259"
+  },
+  "title": "Content Writing & Copywriting",
+  "description": "Master the art of persuasive writing for digital marketing, blogs, and business communications. Learn SEO writing and content strategy.",
+  "domain": "Writing",
+  "startDate": {
+    "$date": "2024-09-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2024-11-01T00:00:00.000Z"
+  },
+  "sessions": 16,
+  "cost": 500,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800&h=600&fit=crop",
+  "availableSlots": 25,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d3"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Writing Fundamentals",
+      "lessons": [
+        {
+          "title": "Content Strategy",
+          "duration": "2h"
+        },
+        {
+          "title": "SEO Writing",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-08-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a025a"
+  },
+  "title": "Virtual Reality Development",
+  "description": "Create immersive VR experiences using Unity and Unreal Engine. Learn VR interaction design, 3D environments, and VR optimization.",
+  "domain": "Virtual Reality",
+  "startDate": {
+    "$date": "2024-10-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-01-01T00:00:00.000Z"
+  },
+  "sessions": 28,
+  "cost": 1300,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1592478411213-6153e4ebc696?w=800&h=600&fit=crop",
+  "availableSlots": 10,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d4"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "VR Fundamentals",
+      "lessons": [
+        {
+          "title": "VR Hardware & Software",
+          "duration": "2h"
+        },
+        {
+          "title": "Unity VR Development",
+          "duration": "4h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-09-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a025b"
+  },
+  "title": "Financial Technology (FinTech)",
+  "description": "Explore the intersection of finance and technology. Learn about digital payments, cryptocurrency, robo-advisors, and financial APIs.",
+  "domain": "FinTech",
+  "startDate": {
+    "$date": "2024-11-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-02-01T00:00:00.000Z"
+  },
+  "sessions": 20,
+  "cost": 1000,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=800&h=600&fit=crop",
+  "availableSlots": 18,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d0"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "FinTech Fundamentals",
+      "lessons": [
+        {
+          "title": "Digital Banking",
+          "duration": "3h"
+        },
+        {
+          "title": "Cryptocurrency & DeFi",
+          "duration": "3h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-10-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a025c"
+  },
+  "title": "Graphic Design Mastery",
+  "description": "Master visual communication through graphic design. Learn Adobe Creative Suite, typography, branding, and print/digital design principles.",
+  "domain": "Graphic Design",
+  "startDate": {
+    "$date": "2024-12-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-03-01T00:00:00.000Z"
+  },
+  "sessions": 22,
+  "cost": 750,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=600&fit=crop",
+  "availableSlots": 20,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d3"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Design Principles",
+      "lessons": [
+        {
+          "title": "Typography & Layout",
+          "duration": "3h"
+        },
+        {
+          "title": "Brand Identity Design",
+          "duration": "3h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-11-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-11-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a025d"
+  },
+  "title": "Quantum Computing Fundamentals",
+  "description": "Explore the fascinating world of quantum computing. Learn quantum algorithms, quantum programming with Qiskit, and quantum applications.",
+  "domain": "Quantum Computing",
+  "startDate": {
+    "$date": "2025-01-15T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-04-15T00:00:00.000Z"
+  },
+  "sessions": 24,
+  "cost": 1400,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&h=600&fit=crop",
+  "availableSlots": 8,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d4"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Quantum Basics",
+      "lessons": [
+        {
+          "title": "Quantum Mechanics for Computing",
+          "duration": "3h"
+        },
+        {
+          "title": "Quantum Algorithms",
+          "duration": "4h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-01-10T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-10T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a025e"
+  },
+  "title": "Music Production & Audio Engineering",
+  "description": "Create professional music tracks and master audio engineering. Learn DAWs, mixing, mastering, and sound design techniques.",
+  "domain": "Audio Production",
+  "startDate": {
+    "$date": "2025-02-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-05-01T00:00:00.000Z"
+  },
+  "sessions": 26,
+  "cost": 950,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&h=600&fit=crop",
+  "availableSlots": 15,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d3"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Music Production",
+      "lessons": [
+        {
+          "title": "DAW Fundamentals",
+          "duration": "3h"
+        },
+        {
+          "title": "Mixing & Mastering",
+          "duration": "4h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-01-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a025f"
+  },
+  "title": "Ethical Hacking & Penetration Testing",
+  "description": "Learn ethical hacking techniques and penetration testing methodologies. Master vulnerability assessment and security auditing.",
+  "domain": "Ethical Hacking",
+  "startDate": {
+    "$date": "2025-03-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-06-01T00:00:00.000Z"
+  },
+  "sessions": 28,
+  "cost": 1250,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&h=600&fit=crop",
+  "availableSlots": 12,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d1"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Ethical Hacking",
+      "lessons": [
+        {
+          "title": "Reconnaissance & Scanning",
+          "duration": "3h"
+        },
+        {
+          "title": "Exploitation Techniques",
+          "duration": "4h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-02-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0260"
+  },
+  "title": "Augmented Reality Development",
+  "description": "Build AR applications for mobile and web platforms. Learn ARCore, ARKit, and WebXR to create immersive augmented reality experiences.",
+  "domain": "Augmented Reality",
+  "startDate": {
+    "$date": "2025-04-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-07-01T00:00:00.000Z"
+  },
+  "sessions": 24,
+  "cost": 1150,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1592478411213-6153e4ebc696?w=800&h=600&fit=crop",
+  "availableSlots": 14,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d2"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "AR Fundamentals",
+      "lessons": [
+        {
+          "title": "AR SDK Integration",
+          "duration": "3h"
+        },
+        {
+          "title": "3D Object Tracking",
+          "duration": "3h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-03-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0261"
+  },
+  "title": "Business Intelligence & Analytics",
+  "description": "Transform data into business insights using BI tools. Learn Power BI, Tableau, and advanced analytics for business decision making.",
+  "domain": "Business Intelligence",
+  "startDate": {
+    "$date": "2025-05-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-08-01T00:00:00.000Z"
+  },
+  "sessions": 22,
+  "cost": 900,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
+  "availableSlots": 16,
+  "language": "ro",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d0"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "BI Fundamentals",
+      "lessons": [
+        {
+          "title": "Data Visualization",
+          "duration": "3h"
+        },
+        {
+          "title": "Dashboard Creation",
+          "duration": "3h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-04-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0262"
+  },
+  "title": "Microservices Architecture",
+  "description": "Design and implement scalable microservices architectures. Learn Docker, Kubernetes, API gateways, and distributed systems patterns.",
+  "domain": "Software Architecture",
+  "startDate": {
+    "$date": "2025-06-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-09-01T00:00:00.000Z"
+  },
+  "sessions": 26,
+  "cost": 1300,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?w=800&h=600&fit=crop",
+  "availableSlots": 12,
+  "language": "en",
+  "professorId": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d1"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Microservices Design",
+      "lessons": [
+        {
+          "title": "Service Decomposition",
+          "duration": "3h"
+        },
+        {
+          "title": "API Design Patterns",
+          "duration": "3h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-05-25T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-25T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0263"
+  },
+  "title": "Test Course - Full Enrollment",
+  "description": "This is a test course that demonstrates the 'Full' enrollment indicator. All slots are taken.",
+  "domain": "Testing",
+  "startDate": {
+    "$date": "2025-03-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-05-01T00:00:00.000Z"
+  },
+  "sessions": 12,
+  "cost": 500,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=600&fit=crop",
+  "availableSlots": 0,
+  "language": "en",
+  "professorId": {
+    "$oid": "6828e7641730e8c5358df34a"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Test Module",
+      "lessons": [
+        {
+          "title": "Test Lesson",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-12-01T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-12-01T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0264"
+  },
+  "title": "Test Course - Inactive",
+  "description": "This is a test course that demonstrates the 'Inactive' enrollment indicator. The course is not active.",
+  "domain": "Testing",
+  "startDate": {
+    "$date": "2025-04-01T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-06-01T00:00:00.000Z"
+  },
+  "sessions": 10,
+  "cost": 400,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=600&fit=crop",
+  "availableSlots": 20,
+  "language": "en",
+  "professorId": {
+    "$oid": "6828e7641730e8c5358df34a"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Test Module",
+      "lessons": [
+        {
+          "title": "Test Lesson",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": false,
+  "createdAt": {
+    "$date": "2024-12-01T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-12-01T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0265"
+  },
+  "title": "Test Course - Few Spots Left",
+  "description": "This is a test course that demonstrates the 'Few Spots' enrollment indicator. Only 3 slots remaining.",
+  "domain": "Testing",
+  "startDate": {
+    "$date": "2025-02-15T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-04-15T00:00:00.000Z"
+  },
+  "sessions": 14,
+  "cost": 600,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=600&fit=crop",
+  "availableSlots": 3,
+  "language": "en",
+  "professorId": {
+    "$oid": "6828e7641730e8c5358df34a"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Test Module",
+      "lessons": [
+        {
+          "title": "Test Lesson",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-12-01T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-12-01T10:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828f312f00f81d6278a0266"
+  },
+  "title": "Test Course - Available",
+  "description": "This is a test course that demonstrates the 'Available' enrollment indicator. Plenty of slots available.",
+  "domain": "Testing",
+  "startDate": {
+    "$date": "2025-03-15T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-05-15T00:00:00.000Z"
+  },
+  "sessions": 16,
+  "cost": 700,
+  "priceUnit": "RON",
+  "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=600&fit=crop",
+  "availableSlots": 25,
+  "language": "en",
+  "professorId": {
+    "$oid": "6828e7641730e8c5358df34a"
+  },
+  "studentsEnrolled": [],
+  "modules": [
+    {
+      "title": "Test Module",
+      "lessons": [
+        {
+          "title": "Test Lesson",
+          "duration": "2h"
+        }
+      ]
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-12-01T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-12-01T10:00:00.000Z"
+  },
+  "__v": 0
+}]

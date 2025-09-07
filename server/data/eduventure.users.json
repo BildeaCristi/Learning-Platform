@@ -1,0 +1,748 @@
+[{
+  "_id": {
+    "$oid": "6828bd61167df19c36a29ec1"
+  },
+  "name": "Bildea Ioan Cristian",
+  "email": "bildeaioancristian@gmail.com",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/23G1VzM7/2024-Acer-OLED-option-01-3840x2400.jpg",
+  "enrolledCourses": [],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2025-05-17T16:46:25.314Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-17T19:08:52.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828e7641730e8c5358df34a"
+  },
+  "name": "Ioan Cristian Bîldea",
+  "email": "bildea.cristian77@gmail.com",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "professor",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/gbqydgZm/2024-Acer-OLED-option-02-3840x2400.jpg",
+  "enrolledCourses": [],
+  "createdCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0242"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a0243"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024c"
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-05-17T19:45:40.978Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-17T19:45:40.978Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6828cbfdd6919f0340629a1d"
+  },
+  "name": "Test Student",
+  "email": "student@example.com",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "en",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0242"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2025-05-17T17:48:45.695Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-27T20:51:01.881Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6834bc53b1d81fff37585eeb"
+  },
+  "name": "Bildea Ioan Cristian",
+  "email": "admin111@gmail.com",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "en",
+  "profileImage": "https://i.ibb.co/bgLq2wQX/Cristi.png",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0243"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2025-05-26T19:09:07.874Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-26T21:54:59.189Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6834bae1b1d81fff37585ece"
+  },
+  "name": "Bildea Ioan Cristian",
+  "email": "admin@gmail.com",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "professor",
+  "preferredLanguage": "en",
+  "profileImage": "https://i.ibb.co/bgLq2wQX/Cristi.png",
+  "enrolledCourses": [],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2025-05-26T19:02:57.299Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-26T19:02:57.299Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6834b4f1b1d81fff37585e50"
+  },
+  "name": "Bildea Ioan Cristian",
+  "email": "bildea.cristian@yahoo.com",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/bgLq2wQX/Cristi.png",
+  "enrolledCourses": [],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2025-05-26T18:37:37.932Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-26T18:37:37.932Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6836ececdaa55d3715d6e9e4"
+  },
+  "name": "Bildea Ioan Cristian",
+  "email": "test01@gmail.com",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/F4v27YBG/pexels-eberhardgross-1062249.jpg",
+  "enrolledCourses": [],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2025-05-28T11:01:00.334Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-28T11:01:00.334Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d0"
+  },
+  "name": "Dr. Maria Popescu",
+  "email": "maria.popescu@unibuc.ro",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "professor",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/23G1VzM7/professor-maria.jpg",
+  "enrolledCourses": [],
+  "createdCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0244"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a0250"
+    }
+  ],
+  "createdAt": {
+    "$date": "2024-01-15T08:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-01-15T08:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d1"
+  },
+  "name": "Prof. Alexandru Ionescu",
+  "email": "alex.ionescu@cs.ro",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "professor",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/gbqydgZm/professor-alex.jpg",
+  "enrolledCourses": [],
+  "createdCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0248"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a0249"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024b"
+    }
+  ],
+  "createdAt": {
+    "$date": "2024-02-10T10:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-02-10T10:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d2"
+  },
+  "name": "Dr. Sarah Johnson",
+  "email": "sarah.johnson@tech.edu",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "professor",
+  "preferredLanguage": "en",
+  "profileImage": "https://i.ibb.co/23G1VzM7/professor-sarah.jpg",
+  "enrolledCourses": [],
+  "createdCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0245"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024d"
+    }
+  ],
+  "createdAt": {
+    "$date": "2024-03-05T14:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-05T14:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d3"
+  },
+  "name": "Prof. Elena Georgescu",
+  "email": "elena.georgescu@design.ro",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "professor",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/gbqydgZm/professor-elena.jpg",
+  "enrolledCourses": [],
+  "createdCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0246"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024e"
+    }
+  ],
+  "createdAt": {
+    "$date": "2024-04-12T09:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-12T09:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d4"
+  },
+  "name": "Dr. Michael Chen",
+  "email": "michael.chen@ai.institute",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "professor",
+  "preferredLanguage": "en",
+  "profileImage": "https://i.ibb.co/23G1VzM7/professor-michael.jpg",
+  "enrolledCourses": [],
+  "createdCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0247"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024a"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024f"
+    }
+  ],
+  "createdAt": {
+    "$date": "2024-05-18T11:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-18T11:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d5"
+  },
+  "name": "Ana-Maria Dumitrescu",
+  "email": "ana.dumitrescu@student.ro",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/F4v27YBG/student-ana.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0242"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024a"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a0246"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2024-01-20T16:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-01-20T16:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d6"
+  },
+  "name": "Mihai Constantinescu",
+  "email": "mihai.const@gmail.com",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/23G1VzM7/student-mihai.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0242"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024a"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a0247"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2024-02-14T12:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-02-14T12:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d7"
+  },
+  "name": "Emma Thompson",
+  "email": "emma.thompson@outlook.com",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "en",
+  "profileImage": "https://i.ibb.co/F4v27YBG/student-emma.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0243"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024b"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a0248"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2024-03-10T14:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-10T14:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d8"
+  },
+  "name": "Andreea Stanciu",
+  "email": "andreea.stanciu@yahoo.ro",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/23G1VzM7/student-andreea.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0243"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024b"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a0249"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2024-04-05T10:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-05T10:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9d9"
+  },
+  "name": "David Rodriguez",
+  "email": "david.rodriguez@gmail.com",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "en",
+  "profileImage": "https://i.ibb.co/F4v27YBG/student-david.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0244"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024c"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024a"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2024-05-22T08:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-22T08:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9da"
+  },
+  "name": "Cristina Marinescu",
+  "email": "cristina.marinescu@student.ro",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/23G1VzM7/student-cristina.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0244"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024c"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024b"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2024-06-15T13:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-15T13:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9db"
+  },
+  "name": "James Wilson",
+  "email": "james.wilson@tech.com",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "en",
+  "profileImage": "https://i.ibb.co/F4v27YBG/student-james.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0245"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024d"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2024-07-08T15:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-08T15:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9dc"
+  },
+  "name": "Raluca Petrescu",
+  "email": "raluca.petrescu@gmail.com",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/23G1VzM7/student-raluca.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0245"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024d"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2024-08-12T11:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T11:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9dd"
+  },
+  "name": "Sophie Martin",
+  "email": "sophie.martin@design.fr",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "en",
+  "profileImage": "https://i.ibb.co/F4v27YBG/student-sophie.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0246"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024e"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2024-09-18T09:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-18T09:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9de"
+  },
+  "name": "Bogdan Radu",
+  "email": "bogdan.radu@dev.ro",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/23G1VzM7/student-bogdan.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0246"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024e"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2024-10-25T14:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-25T14:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9df"
+  },
+  "name": "Lisa Anderson",
+  "email": "lisa.anderson@data.com",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "en",
+  "profileImage": "https://i.ibb.co/F4v27YBG/student-lisa.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0247"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024f"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2024-11-30T16:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-11-30T16:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e0"
+  },
+  "name": "Vlad Munteanu",
+  "email": "vlad.munteanu@mobile.ro",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/23G1VzM7/student-vlad.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0247"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a024f"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2024-12-10T12:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-12-10T12:20:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e1"
+  },
+  "name": "Maria Garcia",
+  "email": "maria.garcia@ai.es",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "en",
+  "profileImage": "https://i.ibb.co/F4v27YBG/student-maria-g.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0248"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a0250"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2025-01-15T10:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-01-15T10:30:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e2"
+  },
+  "name": "Florin Nicolescu",
+  "email": "florin.nicolescu@blockchain.ro",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/23G1VzM7/student-florin.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0248"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a0250"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2025-02-20T14:45:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-20T14:45:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e3"
+  },
+  "name": "Anna Kowalski",
+  "email": "anna.kowalski@cyber.pl",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "en",
+  "profileImage": "https://i.ibb.co/F4v27YBG/student-anna.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0244"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a0249"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2025-03-25T11:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-25T11:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6840a1b2c3d4e5f6a7b8c9e4"
+  },
+  "name": "Gabriel Popescu",
+  "email": "gabriel.popescu@cloud.ro",
+  "password": "$2b$10$dpvHS.UOessq5Km5jjNfnOEko.qdmCJrKnQnfBqDRuhPigxyCKLZK",
+  "role": "student",
+  "preferredLanguage": "ro",
+  "profileImage": "https://i.ibb.co/23G1VzM7/student-gabriel.jpg",
+  "enrolledCourses": [
+    {
+      "$oid": "6828f312f00f81d6278a0245"
+    },
+    {
+      "$oid": "6828f312f00f81d6278a0249"
+    }
+  ],
+  "createdCourses": [],
+  "createdAt": {
+    "$date": "2025-04-30T15:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-30T15:30:00.000Z"
+  },
+  "__v": 0
+}]
